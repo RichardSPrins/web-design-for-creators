@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink: #0a0a14;
+  --color-ink-soft: #1a1a26;
+  --color-cream: #fdf9f1;
+  --color-paper: #fbfaf6;
+
+  --color-brand-50: #fff1f5;
+  --color-brand-100: #ffe1ec;
+  --color-brand-300: #ff89b2;
+  --color-brand-500: #ff2e7e;
+  --color-brand-600: #e51d68;
+  --color-brand-700: #b8164f;
+
+  --color-accent-300: #b9a3ff;
+  --color-accent-500: #6c4cff;
+  --color-accent-600: #4f2fe6;
+
+  --color-lime-glow: #d6ff4d;
+  --color-amber-glow: #ffb347;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+.bg-noise {
+  background-image:
+    radial-gradient(at 20% 10%, rgba(255, 46, 126, 0.08) 0, transparent 50%),
+    radial-gradient(at 80% 0%, rgba(108, 76, 255, 0.08) 0, transparent 50%),
+    radial-gradient(at 0% 90%, rgba(214, 255, 77, 0.12) 0, transparent 50%);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.text-pretty {
+  text-wrap: pretty;
+}
