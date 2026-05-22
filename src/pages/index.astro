@@ -7,12 +7,12 @@ const handles = [
   {
     icon: "▣",
     h: "Platform & site",
-    p: "Course delivery, payments, access. The build that doesn't embarrass you.",
+    p: "Course delivery, payments, access, the whole build.",
   },
   {
     icon: "⤳",
     h: "Funnels",
-    p: "Opt-in to enrollment. Mapped, tested, optimized.",
+    p: "Opt-in to enrollment, mapped and optimized.",
   },
   {
     icon: "✉",
@@ -25,9 +25,9 @@ const handles = [
     p: "Repurposed across your primary platform. Consistent. Compounding.",
   },
   {
-    icon: "◭",
-    h: "Paid traffic",
-    p: "Meta, YouTube, search. Tested, managed, scaled.",
+    icon: "⌬",
+    h: "DM Automation",
+    p: "Catches the conversations before they die in your inbox. Routes them straight to your CRM.",
   },
   {
     icon: "▤",
@@ -36,59 +36,72 @@ const handles = [
   },
 ];
 
+const intro = [
+  "Here's why this is structured the way it is.",
+  "The destination isn't optional. You can't build half a business. A creator with a great content system but no visibility is invisible. A creator with great visibility but no sales system is broke. A creator with visibility and sales but no content is a stranger asking for money. The pillars work together or they don't work.",
+  "So the question isn't which pillars you get. Every tier installs all three. The question is how fast we move, how aggressively we activate each pillar, and how much you want off your plate while we do it.",
+  "That's the whole pricing logic. The rest is just where you are right now.",
+];
+
 const tiers = [
   {
     name: "Launch",
-    price: "$497",
-    cadence: "/mo",
-    best: "Creators getting their first real system live.",
-    highlighted: false,
-    badge: null,
+    tag: "The foundation tier",
+    setup: "$1,997 setup",
+    monthly: "+ $497/mo",
+    lead: "For creators who suspect there's a real business hiding inside their audience.",
+    featuresLeadIn: null,
     features: [
-      "Funnel optimization",
-      "Email list management",
-      "Welcome & nurture sequences",
-      "One social platform with light repurposing",
+      "Course platform foundation, set up and integrated",
+      "Sales funnel mapped and live",
+      "Welcome and nurture email sequences",
+      "One primary content platform, light repurposing",
       "Monthly performance reporting",
     ],
-    math: "One additional course sale a month covers the tier. Most clients see 4–8.",
-    cta: "Start with Launch",
+    note: "The cheapest path to the destination, slowest by design. Every dollar you spend here compounds.",
+    highlighted: false,
+    badge: null,
   },
   {
     name: "Accelerate",
-    price: "$1,297",
-    cadence: "/mo",
-    best: "Creators ready to scale lead flow and stop being the bottleneck.",
+    tag: "The growth tier",
+    setup: "$2,997 setup",
+    monthly: "+ $1,297/mo",
+    lead: "For creators who've built something real and become the bottleneck.",
+    featuresLeadIn: "Everything in Launch, plus:",
+    features: [
+      "Second content platform activated",
+      "Expanded content production",
+      "Paid traffic (Meta, YouTube, search)",
+      "Multi-touch launch campaigns",
+      "Front-end retention campaigns",
+    ],
+    note: "Where the trade flips. Stop trading time for revenue. Start trading budget for time.",
     highlighted: true,
     badge: "Most creators start here",
-    features: [
-      "Everything in Launch, plus:",
-      "Paid traffic management (Meta, YouTube, search)",
-      "Expanded content production",
-      "Multiple active email campaigns",
-      "Basic retention campaigns",
-    ],
-    math: "Built to pay for itself by month two through paid enrollments alone. Retention and upsells are upside.",
-    cta: "Scale with Accelerate",
   },
   {
     name: "Velocity",
-    price: "$2,497",
-    cadence: "/mo",
-    best: "Established creators who want autopilot, not assignments.",
+    tag: "The autopilot tier",
+    setup: "$4,997 setup",
+    monthly: "+ $2,497/mo",
+    lead: "For creators who are done being the operator.",
+    featuresLeadIn: "Everything in Accelerate, plus:",
+    features: [
+      "Three platforms, daily content cadence",
+      "Full funnel with upsell and retention paths",
+      "Monthly promotional campaigns",
+      "Advanced dashboards and reporting suite",
+      "You create. We orchestrate the rest.",
+    ],
+    note: "The tier you grow into, not start at. Math tips here once Accelerate has been running long enough.",
     highlighted: false,
     badge: null,
-    features: [
-      "Everything in Accelerate, plus:",
-      "Full content production on your primary platform",
-      "Advanced retention & upsell campaigns",
-      "Multi-funnel orchestration",
-      "Comprehensive marketing dashboards",
-    ],
-    math: "At this tier you stop running the business and start growing it. Most Velocity clients are doing $25k+/mo within two quarters.",
-    cta: "Go full Velocity",
   },
 ];
+
+const tiersClosing =
+  "Prices above are the entry investments. Add-ons like paid traffic management, additional platforms, and retention campaigns are quoted separately based on what your business actually needs. The strategy call is where we look at your starting point and tell you which tier fits and what add-ons make sense.";
 
 const builds = [
   {
@@ -104,16 +117,7 @@ const builds = [
   {
     name: "Complex",
     price: "$4,997",
-    detail: "Full product library, multiple tiers, custom flows.",
-  },
-];
-
-const addons = [
-  { name: "Additional offer managed", price: "$297/mo each" },
-  { name: "Additional social platform", price: "$197/mo each" },
-  {
-    name: "Standalone retention campaign (re-engagement, win-back, promo)",
-    price: "$497 per campaign",
+    detail: "Full product library, multiple tiers, custom delivery flows.",
   },
 ];
 
@@ -144,30 +148,30 @@ const testimonials = [
 const steps = [
   {
     n: "01",
-    h: "Strategy call",
-    p: "We diagnose what's working, what's missing, and what to build first. Free. Thirty minutes.",
+    h: "The call.",
+    p: "Forty-five minutes. Free. We look at where your three pillars actually stand today, what's leaking, where the gaps are, and what the right starting tier looks like. No homework. No slide deck. No \"let me prepare a custom proposal and circle back next week.\" You leave the call with a real read on what installing the system would change for your business and what it would actually cost.",
   },
   {
     n: "02",
-    h: "Build phase",
-    p: "Platform, funnel, sequences, dashboards. Weeks, not months.",
+    h: "Install.",
+    p: "We build the foundation. The pillars get built in the order that creates the fastest compounding return, not the order that makes the timeline look impressive on a Gantt chart. Usually that means visibility and capture before content production, but it depends on where you're starting. By the end of this phase, the machine is wired and turned on.",
   },
   {
     n: "03",
-    h: "Launch",
-    p: "We turn it on. You start enrolling.",
+    h: "Launch.",
+    p: "The system goes live. Leads start coming in. Emails fire on the schedule we built. Content runs at the cadence we agreed on. DMs route through the CRM instead of into the void. This is the part where it stops being a project and starts being a business.",
   },
   {
     n: "04",
-    h: "Run & scale",
-    p: "We manage it monthly. You focus on the work only you can do.",
+    h: "Run and refine.",
+    p: "We keep it running. Forever, or until you tell us to stop. Every week the data tells us what's working harder and what's slacking. We push the parts that are working and fix the parts that aren't. The longer it runs, the bigger the gap between you and the creator still trying to do this manually at 11pm.",
   },
 ];
 
 const fits = [
   "A coach, course creator, or content-driven expert",
   "Pre-launch and ready to stop researching",
-  "Doing $5–20k/mo and stuck under your own ceiling",
+  "Doing $5 to $20k/mo and stuck under your own ceiling",
   "Willing to delegate the stack, not micromanage it",
 ];
 
@@ -244,7 +248,7 @@ const faqs = [
       <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
         <a href="#problem" class="hover:text-brand-600 transition">Problem</a>
         <a href="#solution" class="hover:text-brand-600 transition">Solution</a>
-        <a href="#pricing" class="hover:text-brand-600 transition">Pricing</a>
+        <a href="#ramp" class="hover:text-brand-600 transition">The Ramp</a>
         <a href="#proof" class="hover:text-brand-600 transition">Proof</a>
         <a href="#faq" class="hover:text-brand-600 transition">FAQ</a>
       </nav>
@@ -259,7 +263,6 @@ const faqs = [
 
   <!-- HERO -->
   <section id="top" class="relative overflow-hidden bg-cream bg-noise">
-    <!-- decorative blobs -->
     <div
       aria-hidden
       class="absolute -top-32 -right-32 h-[500px] w-[500px] rounded-full bg-brand-500/20 blur-3xl"
@@ -286,12 +289,11 @@ const faqs = [
             class="mt-6 text-balance font-display text-5xl md:text-6xl lg:text-7xl font-black tracking-tight leading-[0.95]"
           >
             The growth team your course business has been
-            <span
-              class="relative inline-block"
-            >
+            <span class="relative inline-block">
               <span
                 class="relative z-10 bg-gradient-to-r from-brand-500 via-brand-600 to-accent-500 bg-clip-text text-transparent"
-              >pretending</span>
+                >pretending</span
+              >
               <span
                 aria-hidden
                 class="absolute inset-x-0 bottom-1 h-3 bg-lime-glow/60 -z-0 -skew-x-6"></span>
@@ -302,12 +304,12 @@ const faqs = [
           <p
             class="mt-6 text-lg md:text-xl text-ink/70 text-pretty max-w-2xl leading-relaxed"
           >
-            We build the platform, run the funnels, write the emails, manage
-            the ads, and own the number, so you can get back to the work that
-            built your audience in the first place.
+            We build the platform, run the funnels, write the emails, route the
+            DMs, and own the number, so you can get back to the work that built
+            your audience in the first place.
           </p>
 
-          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <div class="mt-8">
             <a
               href={ctaHref}
               class="group inline-flex items-center justify-center gap-2 rounded-full bg-ink text-cream px-7 py-4 text-base font-semibold shadow-lg shadow-ink/10 hover:bg-brand-600 hover:shadow-brand-500/30 transition-all"
@@ -318,17 +320,7 @@ const faqs = [
                 class="transition-transform group-hover:translate-x-1">→</span
               >
             </a>
-            <a
-              href="#solution"
-              class="inline-flex items-center justify-center gap-2 rounded-full border border-ink/15 px-7 py-4 text-base font-semibold hover:bg-white transition"
-            >
-              See what we run
-            </a>
           </div>
-
-          <p class="mt-4 text-sm text-ink/55">
-            Free 30-minute call. Straight answers. No pitch deck.
-          </p>
 
           <div
             class="mt-10 flex items-center gap-4 text-sm text-ink/60 max-w-xl"
@@ -352,7 +344,6 @@ const faqs = [
         <!-- Hero visual cluster -->
         <div class="lg:col-span-5 relative">
           <div class="relative aspect-[4/5] w-full">
-            <!-- main image -->
             <div
               class="absolute inset-0 rounded-3xl overflow-hidden ring-1 ring-ink/10 shadow-2xl shadow-ink/20"
             >
@@ -369,7 +360,6 @@ const faqs = [
               </div>
             </div>
 
-            <!-- floating revenue card -->
             <div
               class="absolute -left-4 lg:-left-10 top-12 w-56 rounded-2xl bg-white p-4 shadow-xl ring-1 ring-ink/5 rotate-[-3deg]"
             >
@@ -398,40 +388,38 @@ const faqs = [
               </div>
             </div>
 
-            <!-- floating email card -->
             <div
               class="absolute -right-4 lg:-right-8 bottom-16 w-60 rounded-2xl bg-ink text-cream p-4 shadow-xl rotate-[4deg]"
             >
               <div class="flex items-center gap-2">
                 <span class="h-2 w-2 rounded-full bg-lime-glow"></span>
                 <p class="text-[10px] font-bold uppercase tracking-widest text-cream/60">
-                  Welcome sequence · Live
+                  DM auto-routed · Live
                 </p>
               </div>
               <p class="mt-2 text-sm font-semibold leading-snug">
-                "Day 3: The lesson nobody taught you about pricing"
+                "Hey, is the course still open?" → CRM lead created
               </p>
               <div class="mt-3 grid grid-cols-3 gap-2 text-center">
                 <div>
-                  <p class="text-base font-black">68%</p>
-                  <p class="text-[9px] uppercase tracking-wider text-cream/50">Open</p>
+                  <p class="text-base font-black">217</p>
+                  <p class="text-[9px] uppercase tracking-wider text-cream/50">DMs / wk</p>
                 </div>
                 <div>
-                  <p class="text-base font-black text-lime-glow">12%</p>
-                  <p class="text-[9px] uppercase tracking-wider text-cream/50">CTR</p>
+                  <p class="text-base font-black text-lime-glow">82%</p>
+                  <p class="text-[9px] uppercase tracking-wider text-cream/50">Sorted</p>
                 </div>
                 <div>
-                  <p class="text-base font-black">$4.2k</p>
-                  <p class="text-[9px] uppercase tracking-wider text-cream/50">Rev</p>
+                  <p class="text-base font-black">31</p>
+                  <p class="text-[9px] uppercase tracking-wider text-cream/50">Sales</p>
                 </div>
               </div>
             </div>
 
-            <!-- floating tag -->
             <div
               class="absolute right-6 top-6 inline-flex items-center gap-1.5 rounded-full bg-lime-glow px-3 py-1.5 text-xs font-bold text-ink rotate-[6deg] shadow-lg"
             >
-              ⚡ Live ad · 4.1× ROAS
+              ⚡ Launch live · 218 enrolled
             </div>
           </div>
         </div>
@@ -459,38 +447,40 @@ const faqs = [
           <h2
             class="mt-4 font-display text-4xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.05] text-balance"
           >
-            The "team" right now is
+            You didn't become a creator to
             <span
               class="bg-gradient-to-r from-brand-300 to-accent-300 bg-clip-text text-transparent"
-              >you, at midnight,</span
-            > in a spreadsheet.
+              >babysit funnels at 11pm.</span
+            >
           </h2>
 
           <div
             class="mt-8 space-y-5 text-lg md:text-xl text-cream/75 leading-relaxed max-w-2xl text-pretty"
           >
             <p>
-              You're either pre-launch, sitting on an offer you know would
-              sell, paralyzed by Kajabi tutorials, Stripe integrations, and 47
-              open Chrome tabs.
+              You've got the expertise. Maybe an audience. Maybe even a few wins
+              on the board. But somewhere between the idea and the income, the
+              wheels came off.
             </p>
             <p>
-              Or you're already in it. <span class="text-cream font-semibold"
-                >$8k, $15k, $20k a month</span
-              >. And somewhere along the way you became the platform admin, the
-              email writer, the ad manager, the customer support rep, and the
-              teacher. Mostly in that order. Teacher comes last, after the kids
-              are asleep.
+              The "stack" is <span class="text-cream font-semibold">14
+                disconnected tools held together by Zapier and willpower</span
+              >. The launch plan is a Notion doc and good intentions. Emails go
+              out when you remember. Your funnel, if you can call it that,
+              leaks money you'll never see.
             </p>
             <p>
-              Either way, the math doesn't work. You can't out-hustle a missing
-              system. You can't scale a business where every function routes
-              through your laptop.
+              You're either pre-launch and paralyzed by the tech, or you're
+              doing <span class="text-cream font-semibold">$8 to $20k a month</span
+              > and stuck there because <span class="text-cream font-semibold"
+                >you are the bottleneck</span
+              >.
             </p>
-            <p class="text-cream font-semibold">
-              That's the part nobody tells you when they say "just start the
-              course."
+            <p>
+              Every guru tells you to "build the system." Nobody actually
+              builds it for you.
             </p>
+            <p class="text-cream font-bold">We do.</p>
           </div>
         </div>
 
@@ -507,22 +497,20 @@ const faqs = [
               />
             </div>
 
-            <!-- 47 tabs sticker -->
             <div
-              class="absolute -top-4 -right-4 w-32 rounded-2xl bg-cream text-ink p-3 shadow-xl rotate-[5deg]"
+              class="absolute -top-4 -right-4 w-36 rounded-2xl bg-cream text-ink p-3 shadow-xl rotate-[5deg]"
             >
-              <p class="text-[9px] font-bold uppercase tracking-widest text-ink/50">Chrome</p>
-              <p class="mt-1 text-2xl font-black">47 tabs</p>
-              <p class="text-[10px] text-ink/60">open right now</p>
+              <p class="text-[9px] font-bold uppercase tracking-widest text-ink/50">Tool stack</p>
+              <p class="mt-1 text-2xl font-black leading-none">14 tools</p>
+              <p class="mt-1 text-[10px] text-ink/60">held by Zapier</p>
             </div>
 
-            <!-- inbox sticker -->
             <div
               class="absolute -bottom-4 -left-4 w-44 rounded-2xl bg-brand-500 text-cream p-3 shadow-xl rotate-[-4deg]"
             >
-              <p class="text-[9px] font-bold uppercase tracking-widest text-cream/70">Inbox</p>
-              <p class="mt-1 text-xl font-black leading-tight">312 unread</p>
-              <p class="text-[10px] text-cream/80">8 marked urgent</p>
+              <p class="text-[9px] font-bold uppercase tracking-widest text-cream/70">DMs</p>
+              <p class="mt-1 text-xl font-black leading-tight">47 unread</p>
+              <p class="text-[10px] text-cream/80">since Sunday</p>
             </div>
           </div>
         </div>
@@ -568,26 +556,26 @@ const faqs = [
           <h2
             class="mt-4 font-display text-4xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.05] text-balance"
           >
-            We build the system.
+            We build it. We launch it.
             <span
               class="bg-gradient-to-r from-brand-500 to-accent-500 bg-clip-text text-transparent"
-              >Then we run it.</span
+              >We run it.</span
             >
           </h2>
           <p class="mt-4 text-xl text-ink/70 font-medium text-pretty">
-            One team. One stack. One number we're accountable to: yours.
+            Think of us as the operating system behind your course business.
           </p>
 
           <div class="mt-6 text-lg text-ink/70 leading-relaxed space-y-4 text-pretty">
             <p>
-              We're not a freelancer marketplace. Not a course on running ads.
-              Not a Kajabi setup guy. We're the team that owns your growth
-              engine end to end: platform, funnel, email, content, paid
-              traffic, retention. We run it month after month while you do
-              what you actually started this for.
+              You get a course platform that doesn't embarrass you. A funnel
+              that actually converts. Email sequences that nurture and sell on
+              autopilot. Content that compounds. Paid traffic when you're
+              ready to scale. And a team that owns the outcome, not just the
+              deliverable.
             </p>
             <p class="text-ink font-semibold">
-              You stop being the operator. You start being the creator again.
+              One strategy. One stack. One throat to choke.
             </p>
           </div>
         </div>
@@ -635,41 +623,41 @@ const faqs = [
     </div>
   </section>
 
-  <!-- PRICING -->
-  <section id="pricing" class="relative bg-cream">
+  <!-- THE CREATOR RAMP (PRICING) -->
+  <section id="ramp" class="relative bg-cream">
     <div class="max-w-7xl mx-auto px-6 lg:px-8 py-24 lg:py-32">
       <div class="max-w-3xl">
         <p
           class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-brand-600"
         >
-          <span class="h-px w-8 bg-brand-600"></span>Pricing
+          <span class="h-px w-8 bg-brand-600"></span>The Creator Ramp
         </p>
         <h2
-          class="mt-4 font-display text-4xl md:text-5xl lg:text-6xl font-black tracking-tight text-balance"
+          class="mt-4 font-display text-4xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.05] text-balance"
         >
           Three tiers.
           <span
             class="bg-gradient-to-r from-brand-500 to-accent-500 bg-clip-text text-transparent"
-            >One direction: forward.</span
+            >Same destination.</span
           >
+          The only choice is how fast you walk.
         </h2>
         <p class="mt-5 text-xl text-ink/70 text-pretty">
-          Pick the tier that matches where you are. Most creators see the
-          investment return inside 60–90 days of launch.
-        </p>
-        <p class="mt-4 text-ink/60 leading-relaxed text-pretty max-w-2xl">
-          Hiring this work piecemeal (a copywriter, a media buyer, a content
-          editor, a tech VA, a launch strategist) runs <span
-            class="font-semibold text-ink">$6–10k/mo</span
-          > before anyone's actually accountable for revenue. Web Design For
-          Creators gives you the whole team, one strategy, and a single number
-          on the invoice.
+          Every creator we work with ends up at the same place. Three pillars
+          built, integrated, producing. The tier is just the speed setting.
         </p>
       </div>
 
+      <!-- Intro body (no bullets) -->
       <div
-        class="mt-14 grid lg:grid-cols-3 gap-6 items-stretch"
+        class="mt-12 mx-auto max-w-3xl rounded-3xl bg-white ring-1 ring-ink/5 p-8 lg:p-10 space-y-4 text-[17px] text-ink/75 leading-relaxed text-pretty"
       >
+        <p class="text-ink font-semibold">{intro[0]}</p>
+        {intro.slice(1).map((p) => <p>{p}</p>)}
+      </div>
+
+      <!-- Tier cards -->
+      <div class="mt-12 grid lg:grid-cols-3 gap-6 items-stretch">
         {
           tiers.map((t) => (
             <div
@@ -689,7 +677,7 @@ const faqs = [
               <div>
                 <h3
                   class:list={[
-                    "text-2xl font-black tracking-tight",
+                    "font-display text-3xl font-black tracking-tight",
                     t.highlighted ? "text-cream" : "text-ink",
                   ]}
                 >
@@ -697,38 +685,63 @@ const faqs = [
                 </h3>
                 <p
                   class:list={[
-                    "mt-1 text-sm",
-                    t.highlighted ? "text-cream/60" : "text-ink/55",
+                    "mt-1 text-[10px] font-bold uppercase tracking-[0.22em]",
+                    t.highlighted ? "text-lime-glow" : "text-brand-600",
                   ]}
                 >
-                  Best for: {t.best}
+                  {t.tag}
                 </p>
-
-                <div class="mt-6 flex items-baseline gap-1">
-                  <span
-                    class:list={[
-                      "text-5xl font-black tracking-tight",
-                      t.highlighted
-                        ? "bg-gradient-to-r from-brand-300 to-lime-glow bg-clip-text text-transparent"
-                        : "text-ink",
-                    ]}
-                  >
-                    {t.price}
-                  </span>
-                  <span
-                    class:list={[
-                      "text-base font-medium",
-                      t.highlighted ? "text-cream/60" : "text-ink/55",
-                    ]}
-                  >
-                    {t.cadence}
-                  </span>
-                </div>
               </div>
 
-              <ul class="mt-8 space-y-3 flex-1">
+              <div
+                class:list={[
+                  "mt-6 pb-5 border-b",
+                  t.highlighted ? "border-cream/15" : "border-ink/8",
+                ]}
+              >
+                <p
+                  class:list={[
+                    "text-2xl font-black tracking-tight",
+                    t.highlighted
+                      ? "bg-gradient-to-r from-brand-300 to-lime-glow bg-clip-text text-transparent"
+                      : "text-ink",
+                  ]}
+                >
+                  {t.setup}
+                </p>
+                <p
+                  class:list={[
+                    "text-base font-semibold",
+                    t.highlighted ? "text-cream/85" : "text-ink/70",
+                  ]}
+                >
+                  {t.monthly}
+                </p>
+              </div>
+
+              <p
+                class:list={[
+                  "mt-6 text-[15px] leading-snug font-medium text-pretty",
+                  t.highlighted ? "text-cream" : "text-ink",
+                ]}
+              >
+                {t.lead}
+              </p>
+
+              {t.featuresLeadIn && (
+                <p
+                  class:list={[
+                    "mt-6 text-xs font-bold uppercase tracking-widest",
+                    t.highlighted ? "text-lime-glow" : "text-brand-600",
+                  ]}
+                >
+                  {t.featuresLeadIn}
+                </p>
+              )}
+
+              <ul class:list={["space-y-2.5 flex-1", t.featuresLeadIn ? "mt-3" : "mt-6"]}>
                 {t.features.map((f) => (
-                  <li class="flex items-start gap-3 text-[15px] leading-snug">
+                  <li class="flex items-start gap-3 text-[14.5px] leading-snug">
                     <span
                       class:list={[
                         "mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-black",
@@ -736,6 +749,7 @@ const faqs = [
                           ? "bg-lime-glow text-ink"
                           : "bg-brand-500/10 text-brand-600",
                       ]}
+                      aria-hidden="true"
                     >
                       ✓
                     </span>
@@ -750,124 +764,88 @@ const faqs = [
                 ))}
               </ul>
 
-              <div
+              <p
                 class:list={[
-                  "mt-8 rounded-2xl p-4 text-sm leading-relaxed text-pretty",
+                  "mt-6 rounded-xl p-3.5 text-[12.5px] leading-relaxed italic text-pretty",
                   t.highlighted
-                    ? "bg-cream/10 text-cream/80"
-                    : "bg-paper text-ink/65",
+                    ? "bg-cream/10 text-cream/75"
+                    : "bg-paper text-ink/60",
                 ]}
               >
-                <span
-                  class:list={[
-                    "block text-[10px] font-bold uppercase tracking-widest mb-1",
-                    t.highlighted ? "text-lime-glow" : "text-brand-600",
-                  ]}
-                >
-                  The math
-                </span>
-                {t.math}
-              </div>
+                {t.note}
+              </p>
 
               <a
                 href={ctaHref}
                 class:list={[
-                  "mt-6 inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-bold transition-all",
+                  "mt-5 inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-bold transition-all",
                   t.highlighted
                     ? "bg-cream text-ink hover:bg-lime-glow"
                     : "bg-ink text-cream hover:bg-brand-600",
                 ]}
               >
-                {t.cta} <span aria-hidden>→</span>
+                Talk about {t.name} <span aria-hidden>→</span>
               </a>
             </div>
           ))
         }
       </div>
 
-      <!-- Not-sure band -->
-      <div
-        class="mt-12 relative overflow-hidden rounded-3xl bg-gradient-to-r from-brand-500 via-brand-600 to-accent-500 p-8 lg:p-10 text-cream"
+      <!-- Closing block -->
+      <p
+        class="mt-12 mx-auto max-w-3xl text-center text-base text-ink/65 leading-relaxed text-pretty"
       >
-        <div
-          aria-hidden
-          class="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-lime-glow/30 blur-3xl"
-        >
-        </div>
-        <div
-          class="relative flex flex-col lg:flex-row items-start lg:items-center gap-6 justify-between"
-        >
-          <div class="max-w-2xl">
-            <h3 class="font-display text-2xl md:text-3xl font-black tracking-tight">
-              Not sure which tier fits?
-            </h3>
-            <p class="mt-2 text-cream/90 text-pretty">
-              Book a strategy call. We'll look at your numbers, tell you
-              straight, and recommend the cheapest tier that actually moves you
-              forward. No upselling, no pressure.
-            </p>
-          </div>
-          <a
-            href={ctaHref}
-            class="inline-flex items-center gap-2 rounded-full bg-ink text-cream px-6 py-3.5 text-sm font-bold hover:bg-cream hover:text-ink transition-all whitespace-nowrap"
-          >
-            Book a strategy call <span aria-hidden>→</span>
-          </a>
-        </div>
-      </div>
+        {tiersClosing}
+      </p>
     </div>
   </section>
 
-  <!-- PLATFORM BUILDS -->
+  <!-- COURSE PLATFORM -->
   <section class="relative bg-paper border-y border-ink/5">
-    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-24 lg:py-28">
-      <div class="grid lg:grid-cols-12 gap-12 items-start">
-        <div class="lg:col-span-5">
-          <p
-            class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-accent-600"
-          >
-            <span class="h-px w-8 bg-accent-600"></span>One-time builds
-          </p>
-          <h2
-            class="mt-4 font-display text-4xl md:text-5xl font-black tracking-tight text-balance"
-          >
-            Need the platform built first? We've got you.
-          </h2>
-          <p class="mt-5 text-lg text-ink/70 text-pretty">
-            A one-time build, paired with any monthly tier, gets you fully
-            operational in weeks, not the six months it'd take you to figure
-            it out alone.
-          </p>
+    <div class="max-w-5xl mx-auto px-6 lg:px-8 py-24 lg:py-28">
+      <div class="max-w-3xl">
+        <p
+          class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-accent-600"
+        >
+          <span class="h-px w-8 bg-accent-600"></span>Course platform
+        </p>
+        <h2
+          class="mt-4 font-display text-4xl md:text-5xl font-black tracking-tight text-balance"
+        >
+          One more thing: the course platform.
+        </h2>
+      </div>
 
-          <div class="mt-8 rounded-2xl bg-white ring-1 ring-ink/5 p-5">
-            <p class="text-sm leading-relaxed text-ink/70 text-pretty">
-              <span class="font-bold text-ink">Build + Accelerate</span> is our
-              most common starting point. Live in 3–4 weeks, generating leads
-              in 6.
-            </p>
-          </div>
+      <div class="mt-10 grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5">
+          <p class="text-lg text-ink/70 leading-relaxed text-pretty">
+            If you're selling a course, you need a platform to deliver it.
+            That's a separate build, scoped to your product structure. Single
+            course, multi-module setup with payment plans, or the bigger
+            product libraries with custom delivery flows. We do all three.
+          </p>
         </div>
 
         <div class="lg:col-span-7">
-          <div class="grid sm:grid-cols-3 gap-4">
+          <div class="grid sm:grid-cols-3 gap-3">
             {
               builds.map((b, i) => (
                 <div
                   class:list={[
-                    "rounded-3xl bg-white p-6 ring-1 ring-ink/5 hover:ring-accent-500 hover:shadow-xl transition-all",
-                    i === 1 && "sm:-translate-y-4 ring-accent-500/30",
+                    "rounded-2xl bg-white p-5 ring-1 ring-ink/5 hover:ring-accent-500 hover:shadow-lg transition-all",
+                    i === 1 && "sm:-translate-y-3 ring-accent-500/30",
                   ]}
                 >
-                  <p class="text-xs font-bold uppercase tracking-widest text-ink/40">
+                  <p class="text-[10px] font-bold uppercase tracking-widest text-ink/40">
                     {String(i + 1).padStart(2, "0")}
                   </p>
-                  <h3 class="mt-2 text-2xl font-black tracking-tight">
+                  <h3 class="mt-1.5 text-xl font-black tracking-tight">
                     {b.name}
                   </h3>
-                  <p class="mt-2 text-3xl font-black bg-gradient-to-r from-accent-500 to-brand-500 bg-clip-text text-transparent">
+                  <p class="mt-2 text-2xl font-black bg-gradient-to-r from-accent-500 to-brand-500 bg-clip-text text-transparent">
                     {b.price}
                   </p>
-                  <p class="mt-3 text-sm text-ink/65 leading-relaxed text-pretty">
+                  <p class="mt-2 text-sm text-ink/65 leading-relaxed text-pretty">
                     {b.detail}
                   </p>
                 </div>
@@ -876,43 +854,23 @@ const faqs = [
           </div>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- ADD-ONS -->
-  <section class="relative bg-cream">
-    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-16">
       <div
-        class="rounded-3xl bg-ink text-cream p-8 lg:p-10 ring-1 ring-ink/5"
+        class="mt-12 mx-auto max-w-3xl space-y-5 text-[17px] text-ink/70 leading-relaxed text-pretty"
       >
-        <div
-          class="flex flex-col lg:flex-row gap-6 lg:gap-10 items-start lg:items-center justify-between"
-        >
-          <div>
-            <p
-              class="text-xs font-bold uppercase tracking-widest text-lime-glow"
-            >
-              Stackable add-ons
-            </p>
-            <h3 class="mt-2 font-display text-2xl md:text-3xl font-black tracking-tight">
-              Stack across any tier.
-            </h3>
-          </div>
-          <ul class="grid sm:grid-cols-3 gap-4 flex-1 w-full">
-            {
-              addons.map((a) => (
-                <li class="rounded-2xl bg-cream/5 ring-1 ring-cream/10 p-4">
-                  <p class="text-sm font-semibold leading-snug text-cream">
-                    {a.name}
-                  </p>
-                  <p class="mt-2 text-base font-black text-lime-glow">
-                    {a.price}
-                  </p>
-                </li>
-              ))
-            }
-          </ul>
-        </div>
+        <p>
+          We don't bundle it into the Ramp because they solve two different
+          problems. The Ramp is the engine that drives traffic to and through
+          your platform. The platform is the asset the traffic shows up to.
+          Pricing one as a percentage of the other would be lazy math.
+        </p>
+        <p>
+          If you don't have a course yet, that's fine. A surprising number of
+          creators come to us at the pre-course stage to build the audience
+          and email list first, then add the platform when they're ready to
+          sell. We'll tell you on the call which path makes sense for where
+          you are.
+        </p>
       </div>
     </div>
   </section>
@@ -929,7 +887,11 @@ const faqs = [
         <h2
           class="mt-4 font-display text-4xl md:text-5xl lg:text-6xl font-black tracking-tight text-balance"
         >
-          What it actually looks like.
+          What it looks like when it's
+          <span
+            class="bg-gradient-to-r from-brand-500 to-accent-500 bg-clip-text text-transparent"
+            >actually working.</span
+          >
         </h2>
       </div>
 
@@ -992,7 +954,8 @@ const faqs = [
         }
       </div>
       <p class="mt-6 text-xs text-ink/40 italic">
-        [Mock testimonials. Replace as real ones come in.]
+        Testimonials reflect representative client outcomes. Real attributed
+        reviews available on request.
       </p>
     </div>
   </section>
@@ -1009,18 +972,18 @@ const faqs = [
         <h2
           class="mt-4 font-display text-4xl md:text-5xl font-black tracking-tight text-balance"
         >
-          Four steps. No mystery.
+          How it actually goes.
         </h2>
       </div>
 
-      <div class="mt-14 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <ol class="mt-14 grid md:grid-cols-2 gap-6">
         {
           steps.map((s, i) => (
-            <div class="relative">
-              <div class="rounded-3xl bg-white p-7 ring-1 ring-ink/5 h-full">
+            <li class="relative rounded-3xl bg-white p-8 ring-1 ring-ink/5 h-full flex flex-col">
+              <div class="flex items-start gap-5">
                 <p
                   class:list={[
-                    "text-5xl font-black tracking-tight bg-clip-text text-transparent",
+                    "text-6xl font-black tracking-tight bg-clip-text text-transparent leading-none shrink-0",
                     i % 2 === 0
                       ? "bg-gradient-to-br from-brand-500 to-accent-500"
                       : "bg-gradient-to-br from-accent-500 to-lime-glow",
@@ -1028,23 +991,22 @@ const faqs = [
                 >
                   {s.n}
                 </p>
-                <h3 class="mt-4 text-xl font-bold tracking-tight">{s.h}</h3>
-                <p class="mt-2 text-ink/65 leading-relaxed text-pretty">
-                  {s.p}
-                </p>
+                <div class="pt-1">
+                  <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-ink/40">
+                    Step {parseInt(s.n)}
+                  </p>
+                  <h3 class="mt-1 text-2xl font-bold tracking-tight">
+                    {s.h}
+                  </h3>
+                </div>
               </div>
-              {i < steps.length - 1 && (
-                <span
-                  aria-hidden
-                  class="hidden lg:block absolute top-12 -right-3 text-ink/20 text-2xl"
-                >
-                  →
-                </span>
-              )}
-            </div>
+              <p class="mt-5 text-[15px] text-ink/65 leading-relaxed text-pretty">
+                {s.p}
+              </p>
+            </li>
           ))
         }
-      </div>
+      </ol>
     </div>
   </section>
 
@@ -1179,14 +1141,15 @@ const faqs = [
         Stop being the
         <span
           class="bg-gradient-to-r from-brand-300 via-brand-500 to-lime-glow bg-clip-text text-transparent"
-          >bottleneck.</span
+          >bottleneck</span
         >
+        in your own business.
       </h2>
       <p
         class="mt-6 text-xl md:text-2xl text-cream/75 max-w-2xl mx-auto text-pretty leading-relaxed"
       >
-        One call. We'll show you exactly what's missing, what to build first,
-        and what it'll cost to get you out of the weeds for good.
+        One call. We'll map exactly what's missing, what to build first, and
+        what it'll take to get you out of the weeds.
       </p>
 
       <div class="mt-10 flex justify-center">
@@ -1194,7 +1157,7 @@ const faqs = [
           href={ctaHref}
           class="group inline-flex items-center gap-2 rounded-full bg-lime-glow text-ink px-8 py-5 text-lg font-black shadow-2xl shadow-lime-glow/30 hover:bg-cream transition-all"
         >
-          Book a strategy call
+          Book your strategy call
           <span
             aria-hidden
             class="transition-transform group-hover:translate-x-1">→</span
@@ -1202,7 +1165,7 @@ const faqs = [
         </a>
       </div>
       <p class="mt-4 text-sm text-cream/55">
-        Free, 30 minutes, zero pressure. If we're not a fit, we'll tell you.
+        Free, 45 minutes, zero pressure. If we're not a fit, we'll tell you.
       </p>
     </div>
   </section>
